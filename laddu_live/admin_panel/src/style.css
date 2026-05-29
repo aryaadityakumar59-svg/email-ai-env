@@ -1,0 +1,8 @@
+body { margin: 0; font-family: Inter, system-ui, sans-serif; background: #111018; color: #fff; }
+main { padding: 32px; }
+header { margin-bottom: 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.metric, .panel { background: #1f1b2d; border: 1px solid #343044; border-radius: 18px; padding: 20px; }
+.metric span { display: block; color: #bbb4ce; }
+.metric strong { font-size: 32px; }
+.panel { margin-top: 20px; }
